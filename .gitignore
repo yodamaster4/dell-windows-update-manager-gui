@@ -1,0 +1,13 @@
+# Logs and reports generated at runtime
+*.log
+*.xml
+logs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Packaged builds (e.g. ps2exe output)
+*.exe
